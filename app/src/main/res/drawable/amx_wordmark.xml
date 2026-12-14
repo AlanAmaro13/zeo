@@ -1,0 +1,12 @@
+<!-- AmaroX wordmark (brand/visual/logo/amx-wordmark-*.svg, viewBox 0 140 1179 300). Do not recolor. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="118dp" android:height="30dp" android:viewportWidth="1179" android:viewportHeight="300">
+    <group android:translateY="-140">
+        <group>
+            <clip-path android:pathData="M0,200h2000v180H0z" />
+            <path android:strokeColor="#121214" android:strokeWidth="18" android:pathData="M50,400L150,200L250,400M89,322L211,322M270,380V255M270,300C270,268 292,255 318,255C344,255 365,270 365,300V380M365,300C365,268 387,255 413,255C439,255 460,270 460,300V380M624,255V380M684,380V255M684,305C684,272 706,255 742,255" />
+            <path android:strokeColor="#66686C" android:strokeWidth="36" android:pathData="M928.8,180L1112.1,400M1112.1,180L928.8,400" />
+        </group>
+        <path android:strokeColor="#121214" android:strokeWidth="18" android:pathData="M512,317.5a56,56.5 0,1 0,112 0a56,56.5 0,1 0,-112 0M771,317.5a58,56.5 0,1 0,116 0a58,56.5 0,1 0,-116 0" />
+    </group>
+</vector>

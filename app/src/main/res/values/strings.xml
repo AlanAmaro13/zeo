@@ -1,0 +1,157 @@
+<resources>
+    <string name="app_name" translatable="false">Zeo</string>
+    <string name="lang_en" translatable="false">English</string>
+    <string name="lang_es" translatable="false">Español</string>
+    <string name="design_inox" translatable="false">AmaroX Inox</string>
+    <string name="favorites_name" translatable="false">Favorites</string>
+    <!-- brand sign-off, same in every language -->
+    <string name="by" translatable="false">by</string>
+
+    <plurals name="songs_count">
+        <item quantity="one">%d song</item>
+        <item quantity="other">%d songs</item>
+    </plurals>
+    <string name="search">Search songs, artists, albums</string>
+    <string name="tab_songs">Songs</string>
+    <string name="tab_artists">Artists</string>
+    <string name="tab_albums">Albums</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="loading">Loading library…</string>
+    <string name="none">Nothing here.</string>
+    <string name="play_all">Play</string>
+    <string name="shuffle_all">Shuffle</string>
+    <string name="order">Order</string>
+    <string name="order_az">Title A–Z</string>
+    <string name="order_za">Title Z–A</string>
+    <string name="order_artist">Artist</string>
+    <string name="order_short">Shortest</string>
+    <string name="order_long">Longest</string>
+    <string name="order_random">Random</string>
+    <string name="options">Options</string>
+    <string name="play_next">Play next</string>
+    <string name="add_queue">Add to queue</string>
+    <string name="add_to">Add to playlist</string>
+    <string name="new_playlist">New playlist</string>
+    <string name="name_prompt">Playlist name</string>
+    <string name="rename">Rename</string>
+    <string name="delete_playlist">Delete playlist</string>
+    <string name="confirm_delete">Delete the playlist \"%s\"? The songs stay in the library.</string>
+    <string name="remove_from">Remove from this playlist</string>
+    <string name="added">Added to %s</string>
+    <string name="queued">Added to the queue</string>
+    <string name="no_playlists">No playlists yet.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="unknown">Unknown</string>
+    <string name="unknown_artist">Unknown artist</string>
+
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat_off">Repeat: off</string>
+    <string name="repeat_all">Repeat: all</string>
+    <string name="repeat_one">Repeat: one</string>
+    <string name="open_player">Open player</string>
+    <string name="close">Close player</string>
+    <string name="seek">Position</string>
+    <string name="up_next">Up next</string>
+    <string name="then_list">Then</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="remove">Remove</string>
+    <string name="fav">Add to favorites</string>
+    <string name="unfav">Remove from favorites</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="lyrics_loading">Loading lyrics…</string>
+    <string name="no_lyrics">No lyrics found.</string>
+    <string name="lyrics_offline">Couldn\'t reach LRCLIB. Check your connection.</string>
+    <string name="instrumental">Instrumental</string>
+
+    <string name="back">Back</string>
+    <string name="settings">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language">Language</string>
+    <string name="about">About</string>
+    <string name="about_body">Free and open source music player. Licensed under GPL-3.0. When you open them, lyrics come from LRCLIB and song info from Wikipedia and MusicBrainz: the song\'s title and artist are sent to those sites.</string>
+    <string name="version">Version %s</string>
+    <string name="permission_title">Your music, beautifully played</string>
+    <string name="permission_body">Zeo needs access to the audio files on this device to build your library.</string>
+    <string name="grant">Allow access</string>
+    <string name="open_settings">Open app settings</string>
+    <string name="empty_title">No music found</string>
+    <string name="empty_body">Add MP3, M4A or FLAC files to your device and they will show up here.</string>
+    <string name="order_most">Most played</string>
+    <string name="order_least">Least played</string>
+    <string name="order_rated">Top rated</string>
+    <string name="view_grid">Show as grid</string>
+    <string name="view_list">Show as list</string>
+    <string name="design">Design</string>
+    <string name="design_neu">Neumorphism</string>
+    <string name="design_girlie">Girlie</string>
+    <string name="design_code">Code</string>
+    <string name="design_retro">Retro vinyl</string>
+    <string name="features">Features</string>
+    <string name="rating">Rating</string>
+    <string name="rating_value">%s/10</string>
+    <string name="unrated">Not rated</string>
+    <string name="info">Song info</string>
+    <string name="info_loading">Looking it up…</string>
+    <string name="info_offline">Couldn\'t reach Wikipedia or MusicBrainz. Check your connection.</string>
+    <string name="info_none">Nothing found online about this song.</string>
+    <string name="info_released">Released %s</string>
+    <string name="info_song">About the song</string>
+    <string name="info_artist">About the artist</string>
+    <string name="read_more">Read more on Wikipedia</string>
+    <string name="info_source">From Wikipedia and MusicBrainz</string>
+    <string-array name="feature_titles">
+        <item>Your library</item>
+        <item>Order and view</item>
+        <item>Favorites and playlists</item>
+        <item>Queue</item>
+        <item>Shuffle and repeat</item>
+        <item>Lyrics</item>
+        <item>Song info</item>
+        <item>Ratings and play counts</item>
+        <item>Picks up where you left off</item>
+        <item>Controls everywhere</item>
+        <item>Designs</item>
+        <item>Private</item>
+    </string-array>
+    <string-array name="feature_bodies">
+        <item>Songs, Artists, Albums, Favorites and Playlists from the music on this phone (MP3, M4A, FLAC and more). Search finds titles, artists and albums. Titles like \"Artist - Song (Official Video)\" are shown as just the song.</item>
+        <item>Order songs by title, artist, length, most or least played, rating, or at random. Show them as a list or as a grid of covers. In A–Z order, drag the bar on the right to jump to a letter.</item>
+        <item>Tap the heart to keep a song in Favorites. Make playlists from any song\'s ⋮ menu, then rename or delete them from the playlist page.</item>
+        <item>Play next and Add to queue put songs in Up next. In the player, drag a song by its ≡ handle (or hold it) to reorder Up next and Then, or tap one to jump to it.</item>
+        <item>Shuffle mixes what\'s left without stopping the current song. Repeat cycles through off, all and one.</item>
+        <item>Lyrics stored in the file come first, then LRCLIB online. Synced lyrics follow the song: tap a line to jump there.</item>
+        <item>The info button looks the song and artist up on Wikipedia and MusicBrainz: release date, genres and a short story. The share button makes an Instagram Story of the song playing.</item>
+        <item>Rate any song from 0.1 to 10, decimals included, in the player\'s Rating section (0 means not rated). A song counts as played after half of it, or 30 seconds. Delete a song from the device in its ⋮ menu.</item>
+        <item>Zeo remembers the song, position, queue, shuffle and repeat, even if the app is closed.</item>
+        <item>Notification, lock screen, headphones, Bluetooth, car and smartwatch buttons all control Zeo.</item>
+        <item>Five looks, each with light and dark: AmaroX Inox, Neumorphism, Girlie, Code and Retro vinyl.</item>
+        <item>No account, ads or tracking. Only lyrics and song info go online, and only when you open them.</item>
+    </string-array>
+    <string name="delete_song">Delete from device</string>
+    <string name="confirm_delete_song">Delete \"%s\" from this device? This can\'t be undone.</string>
+    <string name="deleted">Deleted from the device</string>
+    <string name="delete_failed">Couldn\'t delete the song</string>
+    <string name="change">Change</string>
+    <string name="done">Done</string>
+    <string name="share_story">Share to Instagram Stories</string>
+    <string name="story_now_playing">Now playing</string>
+    <string name="feedback">Feedback</string>
+    <string name="suggest_feature">Suggest a feature</string>
+    <string name="report_bug">Report a bug</string>
+    <string name="feedback_body">Ideas and bugs go to alan@amarox.dev. Your email app opens with Zeo\'s version and your phone model filled in.</string>
+    <string name="no_email_app">No email app found. Address copied: alan@amarox.dev</string>
+    <string name="mail_feature_subject">Zeo: feature idea</string>
+    <string name="mail_bug_subject">Zeo: bug report</string>
+    <string name="mail_feature_body">What would you like Zeo to do?\n\n</string>
+    <string name="mail_bug_body">What happened, and what did you expect?\n\nSteps to reproduce:\n1. \n\n</string>
+</resources>
